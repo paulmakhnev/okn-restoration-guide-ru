@@ -1,5 +1,6 @@
 # Проектирование, реставрация и ГИКЭ ОКН — справочник, мастер-промпты и AI-скиллы
 
+[![Веб-витрина GitHub Pages](https://img.shields.io/badge/Веб--витрина-GitHub%20Pages-dbbb83.svg)](https://paulmakhnev.github.io/okn-restoration-guide-ru/)
 [![Мастерская «Интеллект»](https://img.shields.io/badge/Мастерская-Интеллект-dbbb83.svg)](https://xn--e1akkdfp.xn----7sbgdkcawuiasdl7bpbff.xn--p1ai/)
 [![Агентство «Интеллект»](https://img.shields.io/badge/Агентство-Интеллект-121310.svg)](https://xn----7sbgdkcawuiasdl7bpbff.xn--p1ai/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-222.svg)](LICENSE)

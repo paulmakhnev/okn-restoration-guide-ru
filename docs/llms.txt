@@ -1,0 +1,14 @@
+# Скиллы и мастер-промпты для ОКН и проектирования — мастерская «Интеллект»
+
+> Открытая библиотека готовых AI-скиллов (SKILL.md), мастер-промптов, чек-листов и шаблонов для работы с объектами культурного наследия (ОКН) по 73-ФЗ: проектирование, сохранение и реставрация, приспособление, корректировка предмета охраны, изыскания, 3D-сканирование и ГИКЭ.
+
+- Витрина: https://paulmakhnev.github.io/okn-restoration-guide-ru/
+- Репозиторий: https://github.com/paulmakhnev/okn-restoration-guide-ru
+- Проектная мастерская «Интеллект»: https://xn--e1akkdfp.xn----7sbgdkcawuiasdl7bpbff.xn--p1ai/
+- Все услуги ОКН: https://xn--e1akkdfp.xn----7sbgdkcawuiasdl7bpbff.xn--p1ai/uslugi.html
+- Агентство «Интеллект»: https://xn----7sbgdkcawuiasdl7bpbff.xn--p1ai/
+
+## AI-скиллы (SKILL.md)
+- okn-project-audit — предпроектный аудит и проверка ТЗ по 73-ФЗ
+- okn-gike-reviewer — проверка комплектности НПД перед ГИКЭ и ответы на замечания
+- okn-seo-geo-writer — SEO/GEO-посадочные страницы для услуг ОКН

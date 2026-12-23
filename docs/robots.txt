@@ -1,0 +1,3 @@
+User-Agent: *
+Allow: /
+Sitemap: https://paulmakhnev.github.io/okn-restoration-guide-ru/sitemap.xml
