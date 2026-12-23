@@ -32,6 +32,7 @@
 | Скилл | Что делает |
 | :--- | :--- |
 | [`skills/okn-project-audit/SKILL.md`](skills/okn-project-audit/SKILL.md) | Проверяет исходные данные, ТЗ и ограничения по 73-ФЗ, формирует матрицу рисков и недостающих документов |
+| [`skills/okn-protection-scope/SKILL.md`](skills/okn-protection-scope/SKILL.md) | Анализирует предмет охраны и доказательную базу для его корректировки (п. 13 Приказа № 28, 73-ФЗ) |
 | [`skills/okn-gike-reviewer/SKILL.md`](skills/okn-gike-reviewer/SKILL.md) | Проверяет комплектность научно-проектной документации (НПД) перед подачей на ГИКЭ и согласование |
 | [`skills/okn-seo-geo-writer/SKILL.md`](skills/okn-seo-geo-writer/SKILL.md) | Пишет и проверяет SEO/GEO-посадочные страницы для проектной мастерской ОКН (Яндекс, Google, AI-поиск) |
 
